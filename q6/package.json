@@ -1,0 +1,14 @@
+{
+  "name": "q6",
+  "version": "1.0.0",
+  "description": "",
+  "main": "unlinkPromise.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "unlinkPromise.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}

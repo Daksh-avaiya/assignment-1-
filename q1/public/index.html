@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AJAX Example</title>
+</head>
+<body>
+
+<h2>NodeJS AJAX Example</h2>
+
+<button onclick="getData()">Get Message</button>
+
+<p id="result"></p>
+
+<script>
+function getData() {
+
+    var xhr = new XMLHttpRequest();
+
+    xhr.open("GET", "/gethello", true);
+
+    xhr.onload = function () {
+        document.getElementById("result").innerHTML = xhr.responseText;
+    };
+
+    xhr.send();
+}
+</script>
+
+</body>
+</html>
